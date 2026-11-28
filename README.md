@@ -17,7 +17,7 @@ Teniendo instalado **Python 3** y descargado el archivo 'prueba.py' se abre una 
 
 ## Desarrollo con GitHub Copilot
 * **Prompt utilizado**
-  *"Crea un script en Python que pida al usuario una dirección IPv4 y una máscara de subred (por ejemplo, 192.168.1.10 y 255.255.255.0). El programa debe validar que tengan el formato correcto, calcular la dirección de red, la dirección de broadcast y el número total de hosts disponibles."
+"Crea un script en Python que pida al usuario una dirección IPv4 y una máscara de subred (por ejemplo, 192.168.1.10 y 255.255.255.0). El programa debe validar que tengan el formato correcto, calcular la dirección de red, la dirección de broadcast y el número total de hosts disponibles."
 
 * **Consultas y modificaciones propias**
   Tras generar el código base y consultar el funcionamiento del parámetro 'strict=False' en 'ipaddress.IPv4Network', se realizaron las siguientes modificaciones:
